@@ -23,7 +23,7 @@ from frappe.utils import add_months, add_years, cint, cstr, getdate, now_datetim
 from frappe.utils.nestedset import NestedSet
 
 from docx.shared import Mm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from jinja2.sandbox import SandboxedEnvironment
 
 from dms.dms import storage
